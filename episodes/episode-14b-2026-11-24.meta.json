@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-24",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1643,
+  "est_minutes": 13,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Signs of heart attack and stroke risk can appear decades earlier, study finds",
+      "link": "https://www.euronews.com/2026/11/24/signs-of-heart-attack-and-stroke-risk-can-appear-decades-earlier-study-finds"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang",
+      "link": "https://www.bbc.co.uk/news/articles/cq5y1k8ez407o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Stocks climb as Huang's return to Nvidia lifts investor optimism",
+      "link": "https://www.euronews.com/2026/11/24/stocks-climb-as-huangs-return-to-nvidia-lifts-investor-optimism"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "UN chief calls for world to agree on AI oversight within a year",
+      "link": "https://www.aljazeera.com/news/2026/11/24/un-chief-calls-for-world-to-agree-on-ai-oversight-within-a-year?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Nato chief vows defence against space threat after Russian nuclear satellite reports",
+      "link": "https://www.bbc.co.uk/news/articles/c9x2er1ry2mzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "US to blacklist Asian AI firm Megaspeed after Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Visegrád Four leaders voice concerns over EU budget proposal",
+      "link": "https://www.euronews.com/2026/11/23/visegrad-four-leaders-voice-concerns-over-eu-budget-proposal"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Mexico to try ‘El Chapo Isidro’ despite US extradition request",
+      "link": "https://www.aljazeera.com/news/2026/11/24/mexico-to-try-el-chapo-isidro-despite-us-extradition-request?traffic_source=rss"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "KNSB: zes kanshebbers voor eerste marathon op natuurijs",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5666791/knsb-zes-kanshebbers-voor-eerste-marathon-op-natuurijs"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Tabaksplant maakt de werkzame stof van een veelgebruikt kankermedicijn",
+      "link": "https://scientias.nl/tabaksplant-maakt-de-werkzame-stof-van-een-veelgebruikt-kankermedicijn/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "met hortence sarmaat 84 verliest curacao binnen week nog een muziekicoon",
+      "link": "https://nos.nl/artikel/2640783-met-hortence-sarmaat-84-verliest-curacao-binnen-week-nog-een-muziekicoon"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "terugkeer topman huang na druk van trump bezorgt nvidia bestuur gezichtsverlies",
+      "link": "https://nos.nl/artikel/2640768-terugkeer-topman-huang-na-druk-van-trump-bezorgt-nvidia-bestuur-gezichtsverlies"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "mislukte klimaattop maakt milieustudenten juist strijdbaar motivatie om door te gaan",
+      "link": "https://nos.nl/artikel/2640769-mislukte-klimaattop-maakt-milieustudenten-juist-strijdbaar-motivatie-om-door-te-gaan"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "drie gewonden onder wie een baby bij droneaanval op colombiaanse politiebasis",
+      "link": "https://nos.nl/artikel/2640772-drie-gewonden-onder-wie-een-baby-bij-droneaanval-op-colombiaanse-politiebasis"
+    }
+  ]
+}
