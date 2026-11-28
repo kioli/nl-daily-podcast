@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-28",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 2088,
+  "est_minutes": 17,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "‘Last local militant’: India declares victory but Kashmir’s rebels adapt",
+      "link": "https://www.aljazeera.com/news/2026/11/28/last-local-militant-india-declares-victory-but-kashmirs-rebels-adapt?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Israeli strike on Doctors Without Borders clinic in Gaza kills two staff",
+      "link": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Parts of US clean up after Thanksgiving storm lashes East Coast",
+      "link": "https://www.aljazeera.com/news/2026/11/28/parts-of-us-clean-up-after-thanksgiving-storm-lashes-east-coast?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
+      "link": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Eight killed in Peruvian military helicopter crash",
+      "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Uganda begins Africa's first mRNA Ebola vaccine trial",
+      "link": "https://www.euronews.com/2026/11/27/uganda-begins-africas-first-mrna-ebola-vaccine-trial"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Estonia will close border with Russia 'to secure Europe,' foreign minister says during Baku visit",
+      "link": "https://www.euronews.com/2026/11/27/estonia-will-close-border-with-russia-to-secure-europe-foreign-minister-says-during-baku-v"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Van Bergen redt in extra tijd punt voor Groningen tegen Willem II",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5667648/van-bergen-redt-extra-tijd-punt-voor-groningen-tegen-willem-ii"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Deze kunstspieren zijn nog geen millimeter dik, maar spelen piano en sturen robotogen",
+      "link": "https://scientias.nl/deze-kunstspieren-zijn-nog-geen-millimeter-dik-maar-spelen-piano-en-sturen-robotogen/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "prorail zet roltrappen stil op vijf stations na ongeluk in amsterdam",
+      "link": "https://nos.nl/artikel/2641332-prorail-zet-roltrappen-stil-op-vijf-stations-na-ongeluk-in-amsterdam"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "rechter beslist over verbod op meta bril vanwege misbruik met stiekem filmen",
+      "link": "https://nos.nl/artikel/2641106-rechter-beslist-over-verbod-op-meta-bril-vanwege-misbruik-met-stiekem-filmen"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "na commotie eert margraten zwarte bevrijders opnieuw nu nog op begraafplaats zelf",
+      "link": "https://nos.nl/artikel/2641314-na-commotie-eert-margraten-zwarte-bevrijders-opnieuw-nu-nog-op-begraafplaats-zelf"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "britse itv news toont beelden van live aangestuurde aanslag in vk vanuit irak",
+      "link": "https://nos.nl/artikel/2641328-britse-itv-news-toont-beelden-van-live-aangestuurde-aanslag-in-vk-vanuit-irak"
+    }
+  ]
+}
