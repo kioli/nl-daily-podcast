@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-29",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1272,
+  "est_minutes": 10,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Eight European countries call on Palestinian Authority to hold elections",
+      "link": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+      "link": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Floods hit Peru and Ecuador as powerful El Niño brings torrential rain",
+      "link": "https://www.euronews.com/2026/11/28/floods-hit-peru-and-ecuador-as-powerful-el-nino-brings-torrential-rain"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Demonstrators in Austria, France and Italy rally to end violence against women",
+      "link": "https://www.euronews.com/2026/11/28/demonstrators-in-austria-france-and-italy-rally-to-end-violence-against-women"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Netanyahu and Eisenkot agree to meet for coalition talks on Sunday",
+      "link": "https://www.euronews.com/2026/11/28/netanyahu-willing-to-let-eisenkot-serve-first-as-pm-in-unity-government"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Vollering wint voor tweede keer wielerprijs Vélo d'Or",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5667752/vollering-wint-voor-tweede-keer-wielerprijs-velo-dor"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Waarom we minder snel iets kopen op onze smartphone",
+      "link": "https://scientias.nl/waarom-we-minder-snel-iets-kopen-op-onze-smartphone/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "georgiers weer de straat op twee jaar na opschorten gesprekken over eu toetreding",
+      "link": "https://nos.nl/artikel/2641475-georgiers-weer-de-straat-op-twee-jaar-na-opschorten-gesprekken-over-eu-toetreding"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "duitse economie groeit eindelijk weer vooral door geld pompen in defensie",
+      "link": "https://nos.nl/artikel/2641444-duitse-economie-groeit-eindelijk-weer-vooral-door-geld-pompen-in-defensie"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "schaduwburgemeesters van de stad nog steeds onmisbaar voor bruisend nachtleven",
+      "link": "https://nos.nl/artikel/2641407-schaduwburgemeesters-van-de-stad-nog-steeds-onmisbaar-voor-bruisend-nachtleven"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "netanyahu wil premierschap delen met oppositieleider eisenkot in eenheidsregering",
+      "link": "https://nos.nl/artikel/2641450-netanyahu-wil-premierschap-delen-met-oppositieleider-eisenkot-in-eenheidsregering"
+    }
+  ]
+}
