@@ -1,0 +1,109 @@
+{
+  "date": "2026-11-30",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1373,
+  "est_minutes": 11,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "EU Observer",
+    "Euronews",
+    "NOS Binnenland",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Algemeen",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Nearly half of people with HIV in Europe are diagnosed late, report warns",
+      "link": "https://www.euronews.com/2026/11/30/nearly-half-of-people-with-hiv-in-europe-are-diagnosed-late-report-warns"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Spain swings right as Vox comes within reach of power",
+      "link": "https://www.aljazeera.com/news/2026/11/30/spain-swings-right-as-vox-comes-within-reach-of-power?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+      "link": "https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Kim Jong Un to visit China, says state media",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Spain's Popular Party wins election, secures majority with far-right Vox",
+      "link": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "Feijóo’s PP victory comes at the high price of normalising Spain’s far-right",
+      "link": "https://euobserver.com/252360/feijoos-pp-victory-comes-at-the-high-price-of-normalising-spains-far-right/"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "Slovakia’s Fico blocks EU cash for Ukraine while spending scandals pile up at home",
+      "link": "https://euobserver.com/252139/slovakias-fico-blocks-eu-cash-for-ukraine-while-spending-scandals-pile-up-at-home/"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Italiaanse tennissers winnen Davis Cup voor vierde keer op rij",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5667871/italiaanse-tennissers-winnen-davis-cup-voor-vierde-keer-op-rij"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Wat eten libellen als ze op trek zijn? Vaak hun eigen reisgenoten",
+      "link": "https://scientias.nl/wat-eten-libellen-als-ze-op-trek-zijn-vaak-hun-eigen-reisgenoten/"
+    },
+    {
+      "source": "RTL Algemeen",
+      "category": "algemeen",
+      "title": "Adviesraad: kabinet moet meer doen om burgers te beschermen tegen cybercrime",
+      "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5667878/advies-kabinet-cybercrime"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "duitse economie groeit eindelijk weer vooral door geld pompen in defensie",
+      "link": "https://nos.nl/artikel/2641444-duitse-economie-groeit-eindelijk-weer-vooral-door-geld-pompen-in-defensie"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "grote kans op mist code geel in westelijke helft van het land",
+      "link": "https://nos.nl/artikel/2641575-grote-kans-op-mist-code-geel-in-westelijke-helft-van-het-land"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "israel geeft groen licht voor proef met internationale troepenmacht in gaza",
+      "link": "https://nos.nl/artikel/2641600-israel-geeft-groen-licht-voor-proef-met-internationale-troepenmacht-in-gaza"
+    }
+  ]
+}
