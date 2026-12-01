@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-01",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1589,
+  "est_minutes": 13,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "EU Observer",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Anthropic unveils method to theoretically break post-quantum encryption",
+      "link": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Canadian government says it was targeted by 'AI-enabled' cyberattack",
+      "link": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
+      "link": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "link": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "What Spain's election means for Europe",
+      "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "The Global South finally has a say on tax — and Europe is doing everything it can to silence it",
+      "link": "https://euobserver.com/252574/a-tax-treaty-based-on-fairness-or-the-slow-death-of-multilateralism/"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+      "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Former Syrian general arrested for ties to 2013 chemical attack",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Sindarov boekt tweede zege op rij in tweekamp WK schaken",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5668029/sindarov-boekt-tweede-zege-op-rij-tweekamp-wk-schaken"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Van Tiangong tot de ruimte tussen de sterren: de week waarin ruimtevaart grenzen verlegde",
+      "link": "https://scientias.nl/ruimtevaartupdate-30-11-2026/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "ests russische grens dicht ik weet niet wanneer ik mijn familie weer zie",
+      "link": "https://nos.nl/artikel/2641744-ests-russische-grens-dicht-ik-weet-niet-wanneer-ik-mijn-familie-weer-zie"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "hoe een perfecte storm door de franse economie raast",
+      "link": "https://nos.nl/artikel/2641720-hoe-een-perfecte-storm-door-de-franse-economie-raast"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "politie bezorgd over bewaren vuurwerk in huis maar inleveren kan niet meer",
+      "link": "https://nos.nl/artikel/2641706-politie-bezorgd-over-bewaren-vuurwerk-in-huis-maar-inleveren-kan-niet-meer"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "rihanna blikt terug op schietpartij bij woning kogel miste mijn hoofd op paar centimeters",
+      "link": "https://nos.nl/artikel/2641735-rihanna-blikt-terug-op-schietpartij-bij-woning-kogel-miste-mijn-hoofd-op-paar-centimeters"
+    }
+  ]
+}
