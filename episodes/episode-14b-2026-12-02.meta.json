@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-02",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 2463,
+  "est_minutes": 20,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "EU Observer",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Europe’s data centre boom could add the equivalent of Spain’s entire electricity demand",
+      "link": "https://www.euronews.com/2026/12/02/europes-data-centre-boom-could-add-the-equivalent-of-spains-entire-electricity-demand"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Planet Labs opens Berlin satellite factory to boost Europe's access to Earth observation data",
+      "link": "https://www.euronews.com/2026/12/02/planet-labs-opens-berlin-satellite-factory-to-boost-europes-access-to-earth-observation-da"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "EU’s Russian LNG bill hits €10bn as import ban looms",
+      "link": "https://www.euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
+      "link": "https://www.aljazeera.com/news/2026/12/2/iran-threatens-gulf-oil-exports-as-trump-says-hes-not-looking-for-a-deal?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "US House passes bill to force further Epstein file releases",
+      "link": "https://www.aljazeera.com/news/2026/12/2/us-house-passes-bill-to-force-further-epstein-file-releases?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "How Europe got derailed by China, as Beijing takes global lead on technology and clean energy",
+      "link": "https://euobserver.com/252930/how-europe-got-derailed-by-china-as-beijing-takes-global-lead-on-technology-and-clean-energy/"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+      "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Bayern boekt in bekerduel met Hertha eerste zege in vier duels",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5668271/bayern-boekt-bekerduel-met-hertha-eerste-zege-vier-duels"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Waarom de elite vaak de macht heeft – en wat we daartegen kunnen doen",
+      "link": "https://scientias.nl/waarom-de-elite-vaak-de-macht-heeft-en-wat-we-daartegen-kunnen-doen/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "bloedbank sanquin moet bloed weggooien omdat donor ozempic gebruikt",
+      "link": "https://nos.nl/artikel/2641900-bloedbank-sanquin-moet-bloed-weggooien-omdat-donor-ozempic-gebruikt"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "eneco stelt klimaatdoel naar beneden bij nul uitstoot niet realistisch",
+      "link": "https://nos.nl/artikel/2641759-eneco-stelt-klimaatdoel-naar-beneden-bij-nul-uitstoot-niet-realistisch"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "waterkanon met traanwater en gehoorbescherming voor agenten bij jaarwisseling",
+      "link": "https://nos.nl/artikel/2641873-waterkanon-met-traanwater-en-gehoorbescherming-voor-agenten-bij-jaarwisseling"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "honderden opgesloten migranten ontdekt in vrachtwagen en loods in mexico",
+      "link": "https://nos.nl/artikel/2641893-honderden-opgesloten-migranten-ontdekt-in-vrachtwagen-en-loods-in-mexico"
+    }
+  ]
+}
