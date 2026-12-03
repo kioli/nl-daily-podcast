@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-03",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1725,
+  "est_minutes": 14,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "EU Observer",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Economie",
+    "RTL Buitenland",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Nvidia’s top lawyer contradicted CEO Huang in testimony, US lawmakers say",
+      "link": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Four hurt in Saudi Arabia as debris from Houthi missile hits Riyadh tower",
+      "link": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower?traffic_source=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "US Congress sends bill to force release of more Epstein files to Trump after it's passed in the Senate",
+      "link": "https://www.euronews.com/2026/12/03/us-congress-sends-bill-to-force-release-of-more-epstein-files-to-trump-after-its-passed-in"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Spanish frigate joins EU's first boarding of 'shadow fleet' tanker",
+      "link": "https://www.euronews.com/2026/12/02/spanish-frigate-joins-eus-first-boarding-of-shadow-fleet-tanker"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "Despite EU watermarking rule, AI firms struggle to recognise their own creations",
+      "link": "https://euobserver.com/253205/despite-eu-watermarking-rule-ai-firms-struggle-to-recognise-their-own-creations/"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+      "link": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Barcelona wint topper tegen Atlético Madrid",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5668489/barcelona-wint-topper-tegen-atletico-madrid"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "DNA-verbinding ontstaat ook zonder leven, zo blijkt uit gruis van planetoïde Bennu",
+      "link": "https://scientias.nl/bennu-gruis-fosfoesters-fosfaat-zonder-leven/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "zoon van gedode regisseur rob reiner wil psychiater aanklagen",
+      "link": "https://nos.nl/artikel/2642032-zoon-van-gedode-regisseur-rob-reiner-wil-psychiater-aanklagen"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "voor het eerst sleept nederlands bedrijf openai voor rechter eist 155 miljoen",
+      "link": "https://nos.nl/artikel/2641948-voor-het-eerst-sleept-nederlands-bedrijf-openai-voor-rechter-eist-155-miljoen"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "verdachten in internationale drugszaak over 700 kilo mdma vrijuit vanwege fouten om",
+      "link": "https://nos.nl/artikel/2641980-verdachten-in-internationale-drugszaak-over-700-kilo-mdma-vrijuit-vanwege-fouten-om"
+    },
+    {
+      "source": "RTL Buitenland",
+      "category": "buitenland",
+      "title": "24 doden bij aanvallen op Oekraïne, Duitse ambassade in Kyiv beschadigd",
+      "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5668473/meerdere-doden-door-russische-aanval-op-kyiv-schade-aan-duitse"
+    }
+  ]
+}
