@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-04",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1417,
+  "est_minutes": 11,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Vučić's former ruling party to boycott presidential election, clearing way for Student List nominee",
+      "link": "https://www.euronews.com/2026/12/04/vucics-former-ruling-party-to-boycott-presidential-election-clearing-way-for-student-list-"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "AI enables mass surveillance and profiling of the public, study warns",
+      "link": "https://www.aljazeera.com/economy/2026/12/4/ai-enables-mass-surveillance-and-profiling-of-the-public-study-warns?traffic_source=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Meloni to von der Leyen: EU 2028-2034 budget must be more balanced",
+      "link": "https://www.euronews.com/2026/12/04/meloni-to-von-der-leyen-eu-2028-2034-budget-must-be-more-balanced"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
+      "link": "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Russia's shadow fleet: France and Britain rally the EU and allies to step up pressure on Moscow",
+      "link": "https://www.euronews.com/2026/12/04/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-mos"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "US 'concerned' by reported plans to fund BBC with streaming service fee",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Ajax-trainer Míchel: aanvallend goed, verdedigend best moeizaam",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5668710/ajax-trainer-michel-aanvallend-goed-verdedigend-best-moeizaam"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Ketamine en hersenstimulatie bieden samen hoop bij hardnekkige depressie",
+      "link": "https://scientias.nl/ketamine-en-hersenstimulatie-bieden-samen-hoop-bij-hardnekkige-depressie/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "amsterdam eert joods maatschappelijk werk met jubileumpenning",
+      "link": "https://nos.nl/artikel/2642172-amsterdam-eert-joods-maatschappelijk-werk-met-jubileumpenning"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "bitcoin zakt naar laagste niveau in twee jaar door zorgen over ai en beveiliging",
+      "link": "https://nos.nl/artikel/2642139-bitcoin-zakt-naar-laagste-niveau-in-twee-jaar-door-zorgen-over-ai-en-beveiliging"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "erasmus mc ziet toch af van rechtszaak om ic klokkenluider te ontslaan",
+      "link": "https://nos.nl/artikel/2642161-erasmus-mc-ziet-toch-af-van-rechtszaak-om-ic-klokkenluider-te-ontslaan"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "felle kritiek van vaticaanse commissie aanpak misbruik moet veel beter",
+      "link": "https://nos.nl/artikel/2642168-felle-kritiek-van-vaticaanse-commissie-aanpak-misbruik-moet-veel-beter"
+    }
+  ]
+}
