@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-05",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1421,
+  "est_minutes": 11,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Economie",
+    "RTL Buitenland",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Man in hospital after being shot by ICE officer in Texas",
+      "link": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Nvidia CEO accused of ‘willful blindness’ after transcript released",
+      "link": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Fire breaks out in Chinese traffic tunnel, kills 26",
+      "link": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "France's AI crossroads: What is at stake ahead of 2027 presidential elections?",
+      "link": "https://www.euronews.com/2026/12/04/frances-ai-crossroads-what-is-at-stake-ahead-of-2027-presidential-elections"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Europe Tonight: Why should European consumers buy EU goods? How to know if it is safe?",
+      "link": "https://www.euronews.com/2026/12/05/europe-tonight-why-should-european-consumers-buy-eu-goods-how-to-know-if-it-is-safe"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Bayern München pakt koppositie na nipte zege op Paderborn",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5668927/bayern-munchen-pakt-koppositie-na-nipte-zege-op-paderborn"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Een graad warmer, tien keer minder haaien: zwartpunthaaien verblijven steeds noordelijker",
+      "link": "https://scientias.nl/een-graad-warmer-tien-keer-minder-haaien-zwartpunthaaien-verblijven-steeds-noordelijker/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "trump benoemt mike waltz die journalist aan geheime chat toevoegde tot perschef",
+      "link": "https://nos.nl/artikel/2642343-trump-benoemt-mike-waltz-die-journalist-aan-geheime-chat-toevoegde-tot-perschef"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "bitcoin ontwikkelaars werken aan betere beveiliging kan nog tot 2028 duren",
+      "link": "https://nos.nl/artikel/2642268-bitcoin-ontwikkelaars-werken-aan-betere-beveiliging-kan-nog-tot-2028-duren"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "ruzie bij zelfscankassa leidt tot dodelijke klap om eist 3 jaar cel",
+      "link": "https://nos.nl/artikel/2642290-ruzie-bij-zelfscankassa-leidt-tot-dodelijke-klap-om-eist-3-jaar-cel"
+    },
+    {
+      "source": "RTL Buitenland",
+      "category": "buitenland",
+      "title": "Britse fan (20) van serie Dexter krijgt levenslang voor moord op 24-jarige vrouw",
+      "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5668886/britse-fan-van-serie-dexter-krijgt-levenslang-voor-moord-op-24"
+    }
+  ]
+}
