@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-06",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 2037,
+  "est_minutes": 16,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Albanian prosecutors probe former defence minister for corruption",
+      "link": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+      "link": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
+      "link": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Hezbollah vows to continue protests 'indefinitely' as tensions with Lebanese government escalate",
+      "link": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Doha Forum: Al-Sharaa describes a new Syria, Turkey urges new regional security, Russia's new \"grand strategy\"",
+      "link": "https://www.euronews.com/2026/12/05/al-sharaa-says-syria-is-an-investment-opportunity-as-turkey-urges-new-regional-security-ow"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "NEC boekt eenvoudige zege bij Sparta: 0-3",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5669043/nec-boekt-eenvoudige-zege-bij-sparta-0-3"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Waarom gaan MS-patiënten op rituximab toch achteruit? “Waarschijnlijk dragen meerdere mechanismen bij”",
+      "link": "https://scientias.nl/vuur-geblust-toch-schade-een-derde-van-de-ms-patienten-op-rituximab-gaat-binnen-tien-jaar-toch-achteruit/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "surfer in australie overleden na haaiaanval bekenden zagen het vanaf het strand",
+      "link": "https://nos.nl/artikel/2642501-surfer-in-australie-overleden-na-haaiaanval-bekenden-zagen-het-vanaf-het-strand"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "bitcoin ontwikkelaars werken aan betere beveiliging kan nog tot 2028 duren",
+      "link": "https://nos.nl/artikel/2642268-bitcoin-ontwikkelaars-werken-aan-betere-beveiliging-kan-nog-tot-2028-duren"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "margriet de moor 85 voor wie schrijven een late roeping was overleden",
+      "link": "https://nos.nl/artikel/2642436-margriet-de-moor-85-voor-wie-schrijven-een-late-roeping-was-overleden"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "mi6 wereld moet zich voorbereiden op complexe cyberverstoringen door ai",
+      "link": "https://nos.nl/artikel/2642478-mi6-wereld-moet-zich-voorbereiden-op-complexe-cyberverstoringen-door-ai"
+    }
+  ]
+}
