@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-07",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1584,
+  "est_minutes": 13,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "EU Observer",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "US stock exchanges take major step toward around-the-clock trading",
+      "link": "https://www.euronews.com/2026/12/07/us-stock-exchanges-take-major-step-toward-around-the-clock-trading"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Search for missing Malaysia Airlines Flight MH370 resumes",
+      "link": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Ecuador arrests former Chilean police major over dictatorship-era murders",
+      "link": "https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "The NeverEnding Story: Cynical EU leaders sucking up to the far right",
+      "link": "https://euobserver.com/253913/the-neverending-story-cynical-eu-leaders-sucking-up-to-the-far-right/"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "[Interview] ‘Limit number of satellites one company can put in space’ call from UN space chief",
+      "link": "https://euobserver.com/253655/interview-limit-number-of-satellites-one-company-can-put-in-space-call-from-un-space-chief/"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Atlético verliest in aanloop duel met PSV thuis van Betis: 5-6",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5669161/atletico-verliest-aanloop-duel-met-psv-thuis-van-betis-5-6"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Een quasi-maan die nooit ver weg is: China verzamelt gruis van Kamo’oalewa",
+      "link": "https://scientias.nl/kamooalewa-dec-26/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "maasvlakte dicht om brand door lek in waterstofleiding nog urenlang overlast",
+      "link": "https://nos.nl/artikel/2642655-maasvlakte-dicht-om-brand-door-lek-in-waterstofleiding-nog-urenlang-overlast"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "bitcoin ontwikkelaars werken aan betere beveiliging kan nog tot 2028 duren",
+      "link": "https://nos.nl/artikel/2642268-bitcoin-ontwikkelaars-werken-aan-betere-beveiliging-kan-nog-tot-2028-duren"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "jetten bij coc als eerste homoseksuele premier voel ik een persoonlijke opdracht",
+      "link": "https://nos.nl/artikel/2642633-jetten-bij-coc-als-eerste-homoseksuele-premier-voel-ik-een-persoonlijke-opdracht"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "eisenkot heeft israelisch minderheidskabinet rond einde premierschap netanyahu dichtbij",
+      "link": "https://nos.nl/artikel/2642642-eisenkot-heeft-israelisch-minderheidskabinet-rond-einde-premierschap-netanyahu-dichtbij"
+    }
+  ]
+}
