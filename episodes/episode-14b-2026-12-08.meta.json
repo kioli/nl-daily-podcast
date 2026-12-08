@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-08",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1399,
+  "est_minutes": 11,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "EU Observer",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Economie",
+    "RTL Buitenland",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Trump to use $300mn TikTok settlement to fund construction of triumphal arch in Washington",
+      "link": "https://www.euronews.com/2026/12/08/trump-to-use-300mn-tiktok-settlement-to-fund-construction-of-triumphal-arch-in-washington"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "UK to enforce under-16 social media ban from May 2027",
+      "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Brazilian scientists discover world’s largest tropical marine forest",
+      "link": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "[Interview] ‘Targeted killings of EU diplomats can happen’ – Ukrainian officer warns of Putin’s campaign to break Western morale",
+      "link": "https://euobserver.com/254104/interview-targeted-killings-of-eu-diplomats-can-happen-ukrainian-officer-warns-of-putins-campaign-to-break-western-morale/"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "Digital wallets for social security get the green light from EU labour ministers",
+      "link": "https://euobserver.com/254108/digital-wallets-for-social-security-get-the-green-light-from-eu-labour-ministers/"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Feyenoord mist Hadj Moussa in CL-duel bij Viking",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5669319/feyenoord-mist-hadj-moussa-cl-duel-bij-viking"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Van Texas tot Tianwen: een week vol ruimtevaartprimeurs en onderhuidse spanningen",
+      "link": "https://scientias.nl/van-texas-tot-tianwen-een-week-vol-ruimtevaartprimeurs-en-onderhuidse-spanningen/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "start rechtszaak over geweld in overasselt opvallend en uniek",
+      "link": "https://nos.nl/artikel/2642804-start-rechtszaak-over-geweld-in-overasselt-opvallend-en-uniek"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "brand door lek waterstofleiding wat is waterstof en waarvoor wordt het gebruikt",
+      "link": "https://nos.nl/artikel/2642708-brand-door-lek-waterstofleiding-wat-is-waterstof-en-waarvoor-wordt-het-gebruikt"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "zorgvilla in dedemsvaart moet zorg staken vanwege ernstige tekortkomingen",
+      "link": "https://nos.nl/artikel/2642789-zorgvilla-in-dedemsvaart-moet-zorg-staken-vanwege-ernstige-tekortkomingen"
+    },
+    {
+      "source": "RTL Buitenland",
+      "category": "buitenland",
+      "title": "Trump: bij shutdown militairen terugtrekken en geen hulp meer voor Oekraïne",
+      "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5669384/trump-bij-shutdown-leger-terugtrekken-en-geen-hulp-meer-voor"
+    }
+  ]
+}

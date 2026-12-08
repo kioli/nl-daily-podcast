@@ -8,7 +8,7 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://kioli.github.io/nl-daily-podcast/Cover.jpeg"/>
-    <lastBuildDate>Mon, 07 Dec 2026 05:13:43 +0200</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:13:42 +0200</lastBuildDate>
     <item>
       <title>Aflevering 2026-12-03</title>
       <pubDate>Thu, 03 Dec 2026 06:00:00 +0200</pubDate>
@@ -98,15 +98,6 @@
       <itunes:image href="https://kioli.github.io/nl-daily-podcast/Cover.jpeg"/>
       <itunes:duration>543</itunes:duration>
       <podcast:transcript url="https://kioli.github.io/nl-daily-podcast/episodes/episode-14b-2026-11-24.txt" type="text/plain" language="nl" rel="captions"/>
-    </item>
-    <item>
-      <title>Aflevering 2026-11-23</title>
-      <pubDate>Mon, 23 Nov 2026 06:00:00 +0200</pubDate>
-      <guid isPermaLink="false">nl-daily-2026-11-23-episode-14b-2026-11-23</guid>
-      <enclosure url="https://kioli.github.io/nl-daily-podcast/episodes/episode-14b-2026-11-23.mp3" length="5885118" type="audio/mpeg"/>
-      <itunes:image href="https://kioli.github.io/nl-daily-podcast/Cover.jpeg"/>
-      <itunes:duration>490</itunes:duration>
-      <podcast:transcript url="https://kioli.github.io/nl-daily-podcast/episodes/episode-14b-2026-11-23.txt" type="text/plain" language="nl" rel="captions"/>
     </item>
   </channel>
 </rss>
