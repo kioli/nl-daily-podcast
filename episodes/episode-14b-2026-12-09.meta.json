@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-09",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 2233,
+  "est_minutes": 18,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "EU Observer",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "Who keeps Europe moving when everyone is on the move?",
+      "link": "https://euobserver.com/254251/who-keeps-europe-moving-when-everyone-is-on-the-move/"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Protests hit Canada over bill to speed major projects",
+      "link": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Houthi strike on Saudi Kingdom Tower causes damage and injures 13",
+      "link": "https://www.euronews.com/2026/12/09/houthi-strike-on-saudi-kingdom-tower-causes-damage-and-injures-13"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
+      "link": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
+      "link": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Tusk hails 'promising' talks with Chinese President Xi Jinping",
+      "link": "https://www.euronews.com/2026/12/08/tusk-hails-promising-talks-with-chinese-president-xi-jinping"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+      "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Aanvoerder Valente noemt optreden Feyenoord 'onacceptabel'",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5669570/aanvoerder-valente-noemt-optreden-feyenoord-onacceptabel"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Juist bij erfelijke aanleg voor darmkanker loont gezond leven",
+      "link": "https://scientias.nl/juist-bij-erfelijke-aanleg-voor-darmkanker-loont-gezond-leven/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "een op de drie dak of thuislozen in nederland is jonger dan 28 jaar",
+      "link": "https://nos.nl/artikel/2642965-een-op-de-drie-dak-of-thuislozen-in-nederland-is-jonger-dan-28-jaar"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "na ai bedrijven waarschuwt ook microsoft topman voor gevaren van ai",
+      "link": "https://nos.nl/artikel/2642943-na-ai-bedrijven-waarschuwt-ook-microsoft-topman-voor-gevaren-van-ai"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "oekraiense damsteker heeft ptss en is verminderd toerekeningsvatbaar",
+      "link": "https://nos.nl/artikel/2642942-oekraiense-damsteker-heeft-ptss-en-is-verminderd-toerekeningsvatbaar"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "veelgeprezen stripicoon frank miller overleden bracht karakters tot leven",
+      "link": "https://nos.nl/artikel/2642949-veelgeprezen-stripicoon-frank-miller-overleden-bracht-karakters-tot-leven"
+    }
+  ]
+}
