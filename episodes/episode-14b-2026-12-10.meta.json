@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-10",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1530,
+  "est_minutes": 12,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Economie",
+    "RTL Buitenland",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Intestinal bacteria that mark DNA could help detect colorectal cancer risk",
+      "link": "https://www.euronews.com/2026/12/10/intestinal-bacteria-that-mark-dna-could-help-detect-colorectal-cancer-risk"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
+      "link": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+      "link": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Iraq bans Grand Theft Auto VI over ‘harmful’ content",
+      "link": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Drone attack on Colombian President De la Espriella's helicopter kills one",
+      "link": "https://www.euronews.com/2026/12/10/drone-attack-on-colombian-president-de-la-espriellas-helicopter-kills-one"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Mummy Panchita dated to 4800 BC, oldest confirmed in Lima area",
+      "link": "https://www.euronews.com/2026/12/09/mummy-panchita-dated-to-4800-bc-oldest-confirmed-in-lima-area"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "PSV-coach Bosz kan 'goed leven' met gelijkspel tegen Atlético",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5669788/psv-coach-bosz-kan-goed-leven-met-gelijkspel-tegen-atletico"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Dé velociraptor bestaat niet: bekende fossielen blijken van vier verschillende soorten te komen",
+      "link": "https://scientias.nl/de-velociraptor-bestaat-niet-bekende-fossielen-blijken-van-vier-verschillende-soorten-te-komen/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "koude november in nederland was wereldwijd juist verbijsterend warm",
+      "link": "https://nos.nl/artikel/2643126-koude-november-in-nederland-was-wereldwijd-juist-verbijsterend-warm"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "steeds meer vrijgekomen koopwoningen door vergrijzing grote invloed op huizenmarkt",
+      "link": "https://nos.nl/artikel/2643122-steeds-meer-vrijgekomen-koopwoningen-door-vergrijzing-grote-invloed-op-huizenmarkt"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "jaar na brand vondelkerk amsterdam staan seinen voor herstel op groen",
+      "link": "https://nos.nl/artikel/2643072-jaar-na-brand-vondelkerk-amsterdam-staan-seinen-voor-herstel-op-groen"
+    },
+    {
+      "source": "RTL Buitenland",
+      "category": "buitenland",
+      "title": "Nvidia-topman Huang krijgt volgend jaar 1 dollar salaris (en geen bonussen)",
+      "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5669792/nvidia-topman-jensen-huang-jaarsalaris-1-dollar-miljardair"
+    }
+  ]
+}
