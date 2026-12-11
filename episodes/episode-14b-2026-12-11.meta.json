@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-11",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1147,
+  "est_minutes": 9,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "EU Observer",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Economie",
+    "RTL Buitenland",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Will the US government shut down? Here’s what to know",
+      "link": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Israeli PM Gadi Eisenkot chairs first cabinet meeting after ousting Netanyahu",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+      "link": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "US House votes again to end war on Iran, with support of four Republicans",
+      "link": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "PM reassures Australians as cyber-attack targets government and retail giant stays offline",
+      "link": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Simeon Barclay wins Turner Prize 2026 for work exploring British identity",
+      "link": "https://www.euronews.com/2026/12/10/simeon-barclay-wins-turner-prize-2026-for-work-exploring-british-identity"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "Ukraine sarcastically thanks Russia for fake war map, but is Putin planning to use it as a basis for future peace talks? (Ukraine Battlefield update, Day 1,750)",
+      "link": "https://euobserver.com/255138/ukraine-sarcastically-thanks-russia-for-fake-war-map-but-is-putin-planning-to-use-it-as-basis-for-peace-talks-ukraine-battlefield-update-day-1750/"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "FC Twente lijdt bij Aarhus GF derde nederlaag op rij",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5669990/fc-twente-lijdt-bij-aarhus-gf-derde-nederlaag-op-rij"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Vrijgevigheid spreekt (niet): je doneert wellicht meer bij een oproep in een andere taal",
+      "link": "https://scientias.nl/vrijgevigheid-spreekt-niet-je-doneert-wellicht-meer-bij-een-oproep-in-een-andere-taal/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "israel heeft een nieuwe regering wat gaat premier eisenkot anders doen",
+      "link": "https://nos.nl/artikel/2643266-israel-heeft-een-nieuwe-regering-wat-gaat-premier-eisenkot-anders-doen"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "boodschappenkaarten van rode kruis na hack weer beschikbaar cadeaukaarten nog niet",
+      "link": "https://nos.nl/artikel/2643200-boodschappenkaarten-van-rode-kruis-na-hack-weer-beschikbaar-cadeaukaarten-nog-niet"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "defensie wil met kort geding volkskrant artikel over inlichtingendiensten tegenhouden",
+      "link": "https://nos.nl/artikel/2643235-defensie-wil-met-kort-geding-volkskrant-artikel-over-inlichtingendiensten-tegenhouden"
+    },
+    {
+      "source": "RTL Buitenland",
+      "category": "buitenland",
+      "title": "Oud-legerleider Eisenkot ingezworen als nieuwe premier van Israël",
+      "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5669972/eisenkot-genoeg-steun-nieuwe-regering-premier-israel"
+    }
+  ]
+}
