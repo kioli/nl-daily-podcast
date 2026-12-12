@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-12",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1450,
+  "est_minutes": 12,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "EU Observer",
+    "Euronews",
+    "NOS Binnenland",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Algemeen",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "US agents search Shen Yun headquarters in New York",
+      "link": "https://www.aljazeera.com/news/2026/12/12/us-agents-search-shen-yun-headquarters-in-new-york?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Senate passes funding bill to avert US government shutdown",
+      "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Anthony Joshua defeats Tyson Fury by decision in a heavyweight boxing fight",
+      "link": "https://www.aljazeera.com/sports/2026/12/12/anthony-joshua-defeats-tyson-fury-by-decision-in-a-heavyweight-boxing-fight?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "EU fails to clinch carbon market deal as Italy digs in",
+      "link": "https://www.euronews.com/2026/12/12/eu-fails-to-clinch-carbon-market-deal-as-italy-digs-in"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Macron embarks on farewell tour as Mélenchon and Le Pen vie for overseas votes",
+      "link": "https://www.euronews.com/2026/12/11/macron-embarks-on-farewell-tour-as-melenchon-and-le-pen-vie-for-overseas-votes"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "Russian ‘glide bombs’ dropped by Su-34 jets are becoming more accurate and systematic (Ukraine Battlefield update, Day 1,751)",
+      "link": "https://euobserver.com/255432/russian-glide-bombs-dropped-by-su-34-jets-are-becoming-more-accurate-and-systematic-ukraine-battlefield-update-day-1751/"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Titelverdediger Littler wint eenvoudig van Kist op WK darts",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5670221/titelverdediger-littler-wint-eenvoudig-van-kist-op-wk-darts"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Gehoor in de steigers: oorbotje van 270 miljoen jaar toont mogelijk begin van het reptielenoor",
+      "link": "https://scientias.nl/gehoor-in-de-steigers-oorbotje-van-270-miljoen-jaar-toont-mogelijk-begin-van-het-reptielenoor/"
+    },
+    {
+      "source": "RTL Algemeen",
+      "category": "algemeen",
+      "title": "Joshua wint langverwacht Brits boksduel van Fury",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5670227/joshua-wint-langverwacht-brits-boksduel-van-fury"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "beurzen omlaag nvidia op niveau van voor terugkeer huang",
+      "link": "https://nos.nl/artikel/2643290-beurzen-omlaag-nvidia-op-niveau-van-voor-terugkeer-huang"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "ook leden fnv en cnv stemmen in met cao streekvervoer",
+      "link": "https://nos.nl/artikel/2643369-ook-leden-fnv-en-cnv-stemmen-in-met-cao-streekvervoer"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "studentenprotesten in iran na sluiting universiteiten om energietekort",
+      "link": "https://nos.nl/artikel/2643429-studentenprotesten-in-iran-na-sluiting-universiteiten-om-energietekort"
+    }
+  ]
+}
