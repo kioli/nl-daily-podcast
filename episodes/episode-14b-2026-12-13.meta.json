@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-13",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1305,
+  "est_minutes": 10,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "South Africa probing teen’s flight to Hong Kong without documents check",
+      "link": "https://www.aljazeera.com/news/2026/12/13/south-africa-probing-teens-flight-to-hong-kong-without-documents-check?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Haiti evacuates thousands from city near capital as forces battle gangs",
+      "link": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Trump says Milwaukee mosque shooting ‘terrible thing’",
+      "link": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Tokayev praises Trump's Ukraine peace effort ahead of G20",
+      "link": "https://www.euronews.com/2026/12/12/tokayev-praises-trumps-ukraine-peace-effort-ahead-of-g20"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Lisbon and Rome see mass protests over housing crisis and soaring living costs",
+      "link": "https://www.euronews.com/2026/12/12/lisbon-and-rome-see-mass-protests-over-housing-crisis-and-soaring-living-costs"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Excelsior boekt bij PEC Zwolle derde competitiezege op rij",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5670319/excelsior-boekt-bij-pec-zwolle-derde-competitiezege-op-rij"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Begraven voor later: inheemse volken in de Amazone maakten eeuwenlang brood van knollen",
+      "link": "https://scientias.nl/begraven-voor-later-inheemse-volken-in-de-amazone-maakten-eeuwenlang-brood-van-knollen/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "nieuwe dienstregeling van ns van start met extra treinen en lijnnummers",
+      "link": "https://nos.nl/artikel/2643581-nieuwe-dienstregeling-van-ns-van-start-met-extra-treinen-en-lijnnummers"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "overvloed aan chinese producten vloek en zegen voor nederlandse ondernemers",
+      "link": "https://nos.nl/artikel/2643510-overvloed-aan-chinese-producten-vloek-en-zegen-voor-nederlandse-ondernemers"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "stroomvoorziening in raalte en omgeving na ruim 40 uur volledig hersteld",
+      "link": "https://nos.nl/artikel/2643564-stroomvoorziening-in-raalte-en-omgeving-na-ruim-40-uur-volledig-hersteld"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "baby tje gered uit buik dode moeder na israelische luchtaanval in gaza",
+      "link": "https://nos.nl/artikel/2643572-baby-tje-gered-uit-buik-dode-moeder-na-israelische-luchtaanval-in-gaza"
+    }
+  ]
+}
