@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-14",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1869,
+  "est_minutes": 15,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "EU Observer",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Economie",
+    "RTL Buitenland",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Banks scramble to block credit card rate cap as Washington eyes crackdown",
+      "link": "https://www.euronews.com/2026/12/14/banks-scramble-to-block-credit-card-rate-cap-as-washington-eyes-crackdown"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
+      "link": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Burnham will call out Putin if he joins G20 via video",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "This WEEK: EU leaders to shun Russia’s Lavrov at G20 in Miami and eat dinner with India’s Modi in Brussels, following budget fiasco",
+      "link": "https://euobserver.com/259044/this-week-eu-leaders-to-shun-russias-lavrov-at-g20-in-miami-and-eat-dinner-with-indias-modi-in-brussels-following-budget-fiasco/"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Kuwaiti authorities report drone interceptions early on Monday amid suspicions of renewed Iranian attacks",
+      "link": "https://www.euronews.com/2026/12/14/kuwaiti-authorities-report-drone-interceptions-early-on-monday-amid-suspicions-of-renewed-"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Earthquake in northwest China kills at least 39",
+      "link": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "EU lies about Israel’s Iron Age democracy will perpetuate wars of all against all in the Middle East",
+      "link": "https://euobserver.com/259041/eu-lies-about-israels-iron-age-democracy-will-perpetuate-war-of-all-against-all-in-the-middle-east/"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Real Madrid boekt ruime overwinning op Osasuna",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5670427/real-madrid-boekt-ruime-overwinning-op-osasuna"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Elkaar een handje helpen met schoonmaken: muizen doen het in de buurt van teken",
+      "link": "https://scientias.nl/elkaar-een-handje-helpen-met-schoonmaken-muizen-doen-het-in-de-buurt-van-teken/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "winterfonds geeft 200 000 euro voor verborgen energiearmoede",
+      "link": "https://nos.nl/artikel/2643741-winterfonds-geeft-200-000-euro-voor-verborgen-energiearmoede"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "overvloed aan chinese producten vloek en zegen voor nederlandse ondernemers",
+      "link": "https://nos.nl/artikel/2643510-overvloed-aan-chinese-producten-vloek-en-zegen-voor-nederlandse-ondernemers"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "eeuwenoude dikke zomereik in laren omgevallen wortels konden hem niet meer dragen",
+      "link": "https://nos.nl/artikel/2643719-eeuwenoude-dikke-zomereik-in-laren-omgevallen-wortels-konden-hem-niet-meer-dragen"
+    },
+    {
+      "source": "RTL Buitenland",
+      "category": "buitenland",
+      "title": "Servië scherpt beveiliging militaire installaties aan na explosie",
+      "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5670431/servie-beveiliging-militaire-installaties-explosie"
+    }
+  ]
+}
