@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-15",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1323,
+  "est_minutes": 11,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "EU Observer",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "Europe’s competitiveness depends on making the single market work",
+      "link": "https://euobserver.com/255457/europes-competitiveness-depends-on-making-the-single-market-work/"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "US signs trade deals with Vietnam and India at G20",
+      "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Guterres laments deepening conflict and division in farewell to United Nations",
+      "link": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "People displaced by earthquake in northwestern China face freezing temperatures as relief efforts continue",
+      "link": "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
+      "link": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Putin draws sharp rebuke from European leaders at G20 after claiming Ukraine was not invaded",
+      "link": "https://www.euronews.com/2026/12/14/putin-hits-out-at-western-sanctions-and-denies-invasion-of-ukraine-at-g20-summit"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "India and US sign $500bn trade deal",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Feyenoord gaat voorlopig door met coach Van Bronckhorst",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5670597/feyenoord-gaat-voorlopig-door-met-coach-van-bronckhorst"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Hoe hoger, hoe hechter: natuurlijke selectie lijkt rondwormen langer bij elkaar te houden",
+      "link": "https://scientias.nl/hoe-hoger-hoe-hechter-natuurlijke-selectie-lijkt-rondwormen-langer-bij-elkaar-te-houden/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "woord van het jaar volgens van dale koeltekaart",
+      "link": "https://nos.nl/artikel/2643881-woord-van-het-jaar-volgens-van-dale-koeltekaart"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "nieuwe eurobiljetten bekend vanaf 2030 briefjes met vogels en rivieren",
+      "link": "https://nos.nl/artikel/2643847-nieuwe-eurobiljetten-bekend-vanaf-2030-briefjes-met-vogels-en-rivieren"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "begrip minister voor betalingen aan voorzitter herdenkingscomite slavernijverleden",
+      "link": "https://nos.nl/artikel/2643859-begrip-minister-voor-betalingen-aan-voorzitter-herdenkingscomite-slavernijverleden"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "verdachten aanslagen 9 11 voor militaire rechter maar nog steeds geen proces",
+      "link": "https://nos.nl/artikel/2643877-verdachten-aanslagen-9-11-voor-militaire-rechter-maar-nog-steeds-geen-proces"
+    }
+  ]
+}
