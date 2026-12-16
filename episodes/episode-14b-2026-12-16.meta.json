@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-16",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1206,
+  "est_minutes": 10,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Economie",
+    "RTL Buitenland",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Christmas exposes Spain's problem of unwanted loneliness, affecting one in five adults",
+      "link": "https://www.euronews.com/2026/12/16/christmas-exposes-spains-problem-of-unwanted-loneliness-affecting-one-in-five-adults"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "US confirms it has renewed $20 billion currency swap lifeline for Argentina as debt default fears mount",
+      "link": "https://www.euronews.com/2026/12/16/us-confirms-it-has-renewed-20-billion-currency-swap-lifeline-for-argentina-as-debt-default"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+      "link": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
+      "link": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Trump expresses openness to holding AI guardrail talks but denies urgency for overregulation",
+      "link": "https://www.euronews.com/2026/12/16/trump-expresses-openness-to-holding-ai-guardrail-talks-but-denies-urgency-for-overregulati"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
+      "link": "https://www.aljazeera.com/economy/2026/12/16/tech-firms-say-they-busted-recruitment-campaign-for-russias-war-in-ukraine?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Voetbalbond Centraal-Amerika steunt herverkiezing Infantino",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5670823/voetbalbond-centraal-amerika-steunt-herverkiezing-infantino"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Maken darmbacteriën ons brein sneller oud?",
+      "link": "https://scientias.nl/maken-darmbacterien-ons-brein-sneller-oud/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "nyt nvidia topman gaf in hoorzitting meer affaires met buitenlandse vrouwen toe",
+      "link": "https://nos.nl/artikel/2644100-nyt-nvidia-topman-gaf-in-hoorzitting-meer-affaires-met-buitenlandse-vrouwen-toe"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "zij zitten ziek thuis zij vreest lange wachtlijst uwv hij staat er al op",
+      "link": "https://nos.nl/artikel/2644075-zij-zitten-ziek-thuis-zij-vreest-lange-wachtlijst-uwv-hij-staat-er-al-op"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "verdriet om doodgestoken abi 17 bij school dordrecht dit mag niet gebeuren",
+      "link": "https://nos.nl/artikel/2644061-verdriet-om-doodgestoken-abi-17-bij-school-dordrecht-dit-mag-niet-gebeuren"
+    },
+    {
+      "source": "RTL Buitenland",
+      "category": "buitenland",
+      "title": "Trump noemt G20-top 'historisch succes' en wuift kritiek weg: 'Ik ben niet corrupt'",
+      "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5670835/trump-g20-top-historisch-succes-afsluiting-etentje-xi-jinping"
+    }
+  ]
+}
