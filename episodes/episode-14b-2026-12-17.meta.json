@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-17",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1432,
+  "est_minutes": 11,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Madrid celebrates Christmas with monumental nativity by José Luis Mayo in Retiro Park",
+      "link": "https://www.euronews.com/2026/12/17/madrid-celebrates-christmas-with-monumental-nativity-by-jose-luis-mayo-in-retiro-park"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "UN Security Council fails to agree on successor to Antonio Guterres after 11th straw poll vote",
+      "link": "https://www.euronews.com/2026/12/17/un-security-council-fails-to-agree-on-successor-to-antonio-guterres-after-11th-straw-poll-"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Former marine extradited to US over China pilot training allegations",
+      "link": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "What is ‘AI for All’, South Korea’s free alternative to ChatGPT?",
+      "link": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt?traffic_source=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Death toll from Israel's 'accidental strike' on UN outpost in Syria rises to four, UN says",
+      "link": "https://www.euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+      "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+      "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Sportman van het Jaar Van 't Wout wil wel door tot Spelen 2034",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5671044/sportman-van-het-jaar-van-t-wout-wil-wel-door-tot-spelen-2034"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Wat valt onder uitsluiting op werk? De ene werknemer denkt er anders over dan de andere",
+      "link": "https://scientias.nl/wat-valt-onder-uitsluiting-op-werk-de-ene-werknemer-denkt-er-anders-over-dan-de-andere/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "weer honderden gestolen boodschappen gevonden in een vakantiehuisje in brabant",
+      "link": "https://nos.nl/artikel/2644287-weer-honderden-gestolen-boodschappen-gevonden-in-een-vakantiehuisje-in-brabant"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "kinderopvang straks bijna gratis hoeveel scheelt het en is er genoeg personeel",
+      "link": "https://nos.nl/artikel/2644235-kinderopvang-straks-bijna-gratis-hoeveel-scheelt-het-en-is-er-genoeg-personeel"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "helft nederlanders ervaart hybride oorlog maar angstgevoel is gematigd",
+      "link": "https://nos.nl/artikel/2644274-helft-nederlanders-ervaart-hybride-oorlog-maar-angstgevoel-is-gematigd"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "hooggerechtshof neemt beroep trump in smaadzaak columniste in behandeling",
+      "link": "https://nos.nl/artikel/2644240-hooggerechtshof-neemt-beroep-trump-in-smaadzaak-columniste-in-behandeling"
+    }
+  ]
+}
