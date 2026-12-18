@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-18",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1545,
+  "est_minutes": 12,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "US Congress almost unanimously overrides Trump's presidential veto to block release of remaining Epstein files",
+      "link": "https://www.euronews.com/2026/12/18/us-congress-almost-unanimously-overrides-trumps-presidential-veto-to-block-release-of-rema"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Cuba strengthens defences as US military pressure mounts",
+      "link": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Romania says it foiled multiple Russian-linked sabotage attempts",
+      "link": "https://www.aljazeera.com/news/2026/12/18/romania-says-it-foiled-multiple-russian-linked-sabotage-attempts?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Zimbabwe’s diamond crisis leaves workers unpaid and families struggling",
+      "link": "https://www.aljazeera.com/news/2026/12/18/zimbabwes-diamond-crisis-leaves-workers-unpaid-and-families-struggling?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Romania uncovers alleged Russian plots targeting military and energy sites",
+      "link": "https://www.euronews.com/2026/12/17/romania-uncovers-alleged-russian-plots-targeting-military-and-energy-sites"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Spelen van Los Angeles beginnen met voetbalwedstrijd in New York",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5671269/spelen-van-los-angeles-beginnen-met-voetbalwedstrijd-new-york"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Dit zegt je filmsmaak over je persoonlijkheid",
+      "link": "https://scientias.nl/dit-zegt-je-filmsmaak-over-je-persoonlijkheid/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "bronnen in vs zeggen dat leiders cuba weg willen cuba hamert juist op defensie",
+      "link": "https://nos.nl/artikel/2644438-bronnen-in-vs-zeggen-dat-leiders-cuba-weg-willen-cuba-hamert-juist-op-defensie"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "dit is hoe hackers ai gebruiken het is compleet aan het exploderen",
+      "link": "https://nos.nl/artikel/2644406-dit-is-hoe-hackers-ai-gebruiken-het-is-compleet-aan-het-exploderen"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "drie jaar cel geeist in hoger beroep voor verkrachting op koningsdag amsterdam",
+      "link": "https://nos.nl/artikel/2644415-drie-jaar-cel-geeist-in-hoger-beroep-voor-verkrachting-op-koningsdag-amsterdam"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "miljoenen nigerianen zonder stroom door landelijke stroomuitval",
+      "link": "https://nos.nl/artikel/2644425-miljoenen-nigerianen-zonder-stroom-door-landelijke-stroomuitval"
+    }
+  ]
+}
