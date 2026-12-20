@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-20",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 2072,
+  "est_minutes": 17,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "EU Observer",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Navarre startup designs 3D organ replicas so surgeons can practise operations",
+      "link": "https://www.euronews.com/2026/12/20/navarre-startup-designs-3d-organ-replicas-so-surgeons-can-practise-operations"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "US Vice President JD Vance jeered at conservative convention",
+      "link": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "France deploys 70,000 police officers for nationwide protests, amid ban on city centre demonstrations",
+      "link": "https://www.euronews.com/2026/12/19/france-deploys-70000-police-officers-for-nationwide-protests-amid-ban-on-city-centre-demon"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "EUobserver’s 2027 expansion brings more reporting from central and eastern Europe – in five more languages",
+      "link": "https://euobserver.com/259955/euobservers-2027-expansion-brings-more-reporting-from-central-and-eastern-europe-in-five-more-languages/"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "Crimean Bridge’s second arch visibly damaged after fresh attack by up to 300 drones (Ukraine Battlefield update, Day 1,758)",
+      "link": "https://euobserver.com/260741/crimean-bridges-second-arch-visibly-damaged-after-fresh-attack-by-up-to-300-drones-ukraine-battlefield-update-day-1758/"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Sc Heerenveen verspeelt na acht zeges op rij punten bij Utrecht",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5671581/sc-heerenveen-verspeelt-na-acht-zeges-op-rij-punten-bij-utrecht"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Astronomen vinden een 13 miljard jaar oude ster die eigenlijk niet zou mogen bestaan",
+      "link": "https://scientias.nl/desi-1917/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "man opgepakt in marokko voor aansturen aanval overasselt",
+      "link": "https://nos.nl/artikel/2644720-man-opgepakt-in-marokko-voor-aansturen-aanval-overasselt"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "defensie wil gouden aandeel in cruciaal dronesoftwarebedrijf intelic",
+      "link": "https://nos.nl/artikel/2644496-defensie-wil-gouden-aandeel-in-cruciaal-dronesoftwarebedrijf-intelic"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "patientenfederatie kritisch na uitblijven afspraken over vergoeding behandelingen",
+      "link": "https://nos.nl/artikel/2644650-patientenfederatie-kritisch-na-uitblijven-afspraken-over-vergoeding-behandelingen"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "familie mag vermiste ontdekkingsreiziger mogelijk weer bezoeken na brits vonnis",
+      "link": "https://nos.nl/artikel/2644719-familie-mag-vermiste-ontdekkingsreiziger-mogelijk-weer-bezoeken-na-brits-vonnis"
+    }
+  ]
+}
