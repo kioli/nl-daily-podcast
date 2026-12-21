@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-21",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1350,
+  "est_minutes": 11,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "EU Observer",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "OpenAI says it cut off an experimental AI model which prioritised self-selected goals over assignments",
+      "link": "https://www.euronews.com/2026/12/21/openai-says-it-cut-off-an-experimental-ai-model-which-prioritised-self-selected-goals-over"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+      "link": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "US Senate passes bills to tighten chip exports after Nvidia scandal",
+      "link": "https://www.euronews.com/2026/12/20/us-senate-passes-bills-to-tighten-chip-exports-after-nvidia-scandal"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Iraq, Kurdish authorities reach border deal amid tensions",
+      "link": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "Russia’s reported guilt for the Serbia factory explosion is the last warning before we also see a mass-killing incident inside the EU",
+      "link": "https://euobserver.com/261016/russias-reported-guilt-for-the-serbia-factory-explosion-is-the-last-warning-before-we-also-see-a-mass-killing-incident-inside-the-eu/"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Mbappé schiet Real Madrid naar winst op Deportivo",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5671710/mbappe-schiet-real-madrid-naar-winst-op-deportivo"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "De ruimte viert kerst mee: vier telescoopbeelden die je direct in winterse sfeer brengen",
+      "link": "https://scientias.nl/chandra-kerst-2026/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "eurostar getroffen door cyberaanval omvang datalek nog onbekend",
+      "link": "https://nos.nl/artikel/2644846-eurostar-getroffen-door-cyberaanval-omvang-datalek-nog-onbekend"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "defensie wil gouden aandeel in cruciaal dronesoftwarebedrijf intelic",
+      "link": "https://nos.nl/artikel/2644496-defensie-wil-gouden-aandeel-in-cruciaal-dronesoftwarebedrijf-intelic"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "maastricht krijgt herdenkingsmonument voor zwarte amerikaanse wo ii soldaten",
+      "link": "https://nos.nl/artikel/2644811-maastricht-krijgt-herdenkingsmonument-voor-zwarte-amerikaanse-wo-ii-soldaten"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "amerikaanse senaat verbiedt seksuele relaties tussen senatoren en medewerkers",
+      "link": "https://nos.nl/artikel/2644844-amerikaanse-senaat-verbiedt-seksuele-relaties-tussen-senatoren-en-medewerkers"
+    }
+  ]
+}
