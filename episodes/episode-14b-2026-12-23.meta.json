@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-23",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1889,
+  "est_minutes": 15,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "EU Observer",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Economie",
+    "RTL Buitenland",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Trump rules out immediate joint Iran offensive after meeting Israeli PM Eisenkot",
+      "link": "https://www.euronews.com/2026/12/23/trump-rules-out-immediate-joint-iran-offensive-after-meeting-israeli-pm-eisenkot"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+      "link": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "US warns hostilities with Iran may “escalate rapidly” as Iranian attacks and Hormuz clashes intensify",
+      "link": "https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "The seven weapons on Ukraine’s 2027 wishlist – and what it will actually get (Ukraine Battlefield update, Day 1,762)",
+      "link": "https://euobserver.com/261378/the-seven-weapons-on-ukraines-2027-wishlist-and-what-it-will-actually-get-ukraine-battlefield-update-day-1762/"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "[Interview] Co-chair of European Greens Tsetsi: ‘Leftwing parties are often against almost everything. I advocate a different approach’",
+      "link": "https://euobserver.com/259274/interview-co-chair-of-european-greens-tsetsi-leftwing-parties-are-often-against-almost-everything-i-advocate-a-different-approach/"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "UK man filmed threatening to ‘go to mosque and kill’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "NBA keurt komst van nieuwe basketbalploeg in Las Vegas goed",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5672109/nba-keurt-komst-van-nieuwe-basketbalploeg-las-vegas-goed"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Samen eten houdt tieners vaker van de drank, tot ze jou dronken zien",
+      "link": "https://scientias.nl/samen-eten-houdt-tieners-vaker-van-de-drank-tot-ze-jou-dronken-zien/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "nyt explosies munitiefabriek servie vermoedelijk veroorzaakt door drones",
+      "link": "https://nos.nl/artikel/2645074-nyt-explosies-munitiefabriek-servie-vermoedelijk-veroorzaakt-door-drones"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "nederlandse reacties op chip wet in vs verzet tegenmaatregelen en praten",
+      "link": "https://nos.nl/artikel/2644986-nederlandse-reacties-op-chip-wet-in-vs-verzet-tegenmaatregelen-en-praten"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "minima en winkeliers balen van storing cadeaukaarten wacht met smart op oplossing",
+      "link": "https://nos.nl/artikel/2645020-minima-en-winkeliers-balen-van-storing-cadeaukaarten-wacht-met-smart-op-oplossing"
+    },
+    {
+      "source": "RTL Buitenland",
+      "category": "buitenland",
+      "title": "Trump laat in het midden of hij 'anti-ASML-wet' ondertekent: 'We zullen zien'",
+      "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5672111/trump-twijfelt-hij-amerikaanse-chipwet-gaat-ondertekenen-gevolgen"
+    }
+  ]
+}
