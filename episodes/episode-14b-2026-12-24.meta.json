@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-24",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1636,
+  "est_minutes": 13,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "EU Observer",
+    "Euronews",
+    "NOS Binnenland",
+    "NOS Economie",
+    "RTL Algemeen",
+    "RTL Buitenland",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "US and China agree to extend trade truce by six months",
+      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+      "link": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Finland shoots down flying object, probes suspected airspace violation",
+      "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "UN appoints Catherine Pollard as interim secretary-general",
+      "link": "https://www.euronews.com/2026/12/23/un-appoints-catherine-pollard-as-interim-secretary-general"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "COVID-19 vaccines remain effective against severe illness and death",
+      "link": "https://www.euronews.com/2026/12/23/covid-19-vaccines-remain-effective-against-severe-illness-and-death"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "Russia steps up attacks on Ukrainian cities before Christmas ceasefire; Italy reportedly to donate Eurofighters(Ukraine Battlefield update, day 1,762)",
+      "link": "https://euobserver.com/261625/russia-steps-up-attacks-on-ukrainian-cities-before-christmas-ceasefire-italy-reportedly-to-donate-eurofightersukraine-battlefield-update-day-1762/"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Scorende Ronaldo wint Saudische Supercup met Al-Nassr",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5672280/scorende-ronaldo-wint-saudische-supercup-met-al-nassr"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Herstel van depressie gaat samen met minder kans op chronische aandoeningen",
+      "link": "https://scientias.nl/herstel-van-depressie-gaat-samen-met-minder-kans-op-chronische-aandoeningen/"
+    },
+    {
+      "source": "RTL Algemeen",
+      "category": "algemeen",
+      "title": "Veel bewolking, maar hier en daar was de supermaan te zien: zo zag dat eruit",
+      "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5672322/supermaan-te-zien-boven-nederland-bewolking"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "internationaal strafhof we moeten gaan bankieren bij een centrale bank door sancties vs",
+      "link": "https://nos.nl/artikel/2645155-internationaal-strafhof-we-moeten-gaan-bankieren-bij-een-centrale-bank-door-sancties-vs"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "ziekenhuizen amsterdam en groningen sluiten alsnog akkoord met zorgverzekeraars",
+      "link": "https://nos.nl/artikel/2645179-ziekenhuizen-amsterdam-en-groningen-sluiten-alsnog-akkoord-met-zorgverzekeraars"
+    },
+    {
+      "source": "RTL Buitenland",
+      "category": "buitenland",
+      "title": "Tweeling van derde verdieping uit raam gegooid in Parijs, baby's in levensgevaar",
+      "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5672314/man-gooit-tweeling-uit-raam-van-derde-verdieping-pantin-parijs"
+    }
+  ]
+}
