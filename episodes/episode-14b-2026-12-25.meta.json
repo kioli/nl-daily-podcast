@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-25",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1374,
+  "est_minutes": 11,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+      "link": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+      "link": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+      "link": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Russia slams cancellation of its choir concert at Catholic church in Rome over lobbying by Ukrainian groups",
+      "link": "https://www.euronews.com/2026/12/24/russia-slams-cancellation-of-its-choir-concert-at-catholic-church-in-rome-over-lobbying-by"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Black Forest town of Lahr renames Waldmattensee to 'Lake Ontario' in satirical gift to Canada, jab at Trump",
+      "link": "https://www.euronews.com/2026/12/24/black-forest-town-of-lahr-renames-waldmattensee-to-lake-ontario-in-satirical-gift-to-canad"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Kickbokser Overeem slaat Zimmerman neer bij boksdebuut",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5672496/kickbokser-overeem-slaat-zimmerman-neer-bij-boksdebuut"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Wat is de mooiste ruimtefoto van 2026? Stem op jouw favoriet!",
+      "link": "https://scientias.nl/wat-is-de-mooiste-ruimtefoto-van-2026-stem-op-jouw-favoriet/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "syrische topmilitair ter dood veroordeeld voor martelingen in beruchte gevangenis",
+      "link": "https://nos.nl/artikel/2645291-syrische-topmilitair-ter-dood-veroordeeld-voor-martelingen-in-beruchte-gevangenis"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "mag je nog op straat filmen met een meta bril zes vragen over het verbod",
+      "link": "https://nos.nl/artikel/2645268-mag-je-nog-op-straat-filmen-met-een-meta-bril-zes-vragen-over-het-verbod"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "verkeerschaos drukte en geduld het hoort er allemaal tijdens de kerstdagen",
+      "link": "https://nos.nl/artikel/2645277-verkeerschaos-drukte-en-geduld-het-hoort-er-allemaal-tijdens-de-kerstdagen"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "canadese geldautomaten raken leeg na oproep om contant geld in huis te halen",
+      "link": "https://nos.nl/artikel/2645286-canadese-geldautomaten-raken-leeg-na-oproep-om-contant-geld-in-huis-te-halen"
+    }
+  ]
+}
