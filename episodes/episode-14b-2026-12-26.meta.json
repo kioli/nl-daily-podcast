@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-26",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 2252,
+  "est_minutes": 18,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "MahamaCares: After US aid cuts, Ghana looks within",
+      "link": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
+      "link": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+      "link": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Berlin swimmers brave icy lake and Sydney shivers through coldest Christmas in years",
+      "link": "https://www.euronews.com/2026/12/25/berlin-swimmers-brave-icy-lake-and-sydney-shivers-through-coldest-christmas-in-years"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "China warns of global economic chaos over US chip law",
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Japan approves a record €77.3 billion defence budget",
+      "link": "https://www.euronews.com/2026/12/25/japan-approves-a-record-773-billion-defence-budget"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Pascal Jansen volgt Giovanni van Bronckhorst op bij Feyenoord",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5672567/trainer-jansen-volgt-van-bronckhorst-op-bij-feyenoord"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Suikerwater na The Shining: muizen verklappen hoe snel de hersenschors kan leren",
+      "link": "https://scientias.nl/suikerwater-na-the-shining-muizen-verklappen-hoe-snel-de-hersenschors-kan-leren/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "gijzeling in tbs kliniek nijmegen twee arrestaties",
+      "link": "https://nos.nl/artikel/2645364-gijzeling-in-tbs-kliniek-nijmegen-twee-arrestaties"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "dooft de echte kaars door het succes van de ledvariant wel zo veilig",
+      "link": "https://nos.nl/artikel/2645357-dooft-de-echte-kaars-door-het-succes-van-de-ledvariant-wel-zo-veilig"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "40 jaar wereldkerstcircus in carre kinderen van toen komen nu met hun eigen kinderen",
+      "link": "https://nos.nl/artikel/2645360-40-jaar-wereldkerstcircus-in-carre-kinderen-van-toen-komen-nu-met-hun-eigen-kinderen"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "te vroeg voor conclusies over russische raket in fins luchtruim opzet niet uitsluiten",
+      "link": "https://nos.nl/artikel/2645363-te-vroeg-voor-conclusies-over-russische-raket-in-fins-luchtruim-opzet-niet-uitsluiten"
+    }
+  ]
+}
