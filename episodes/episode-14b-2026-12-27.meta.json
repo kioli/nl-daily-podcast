@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-27",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1241,
+  "est_minutes": 10,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "EU Observer",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+      "link": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "French candidate Teddy Riner holds first major rally in Guadeloupe amid poll struggles",
+      "link": "https://www.euronews.com/2026/12/26/french-candidate-teddy-riner-holds-first-major-rally-in-guadeloupe-amid-poll-struggles"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Judoka Dayyan Boulemtafes and his brother save two skiers in Alps avalanche",
+      "link": "https://www.euronews.com/2026/12/26/judoka-dayyan-boulemtafes-and-his-brother-save-two-skiers-in-alps-avalanche"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "At Turin's Molinette hospital a custom titanium jaw lets 18-year-old open his mouth",
+      "link": "https://www.euronews.com/2026/12/26/at-turins-molinette-hospital-a-custom-titanium-jaw-lets-18-year-old-open-his-mouth"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "[Interview] ‘We need to be realistic and accept some fairly obvious truths,’ says retired general who leads mine clearing charity after five EU states withdrew from anti-mine treaty",
+      "link": "https://euobserver.com/259577/interview-we-need-to-be-realistic-and-accept-some-fairly-obvious-truths-says-retired-general-who-leads-mine-clearing-charity-after-five-eu-states-withdrew-from-anti-mine-treaty/"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Van der Poel wint ondanks val in Gavere derde veldrit op rij",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5672653/van-der-poel-wint-ondanks-val-gavere-derde-veldrit-op-rij"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Boötiden zijn terug: waarom deze korte piek je beste kans op vallende sterren is",
+      "link": "https://scientias.nl/bootiden-zijn-terug-waarom-deze-korte-piek-je-beste-kans-op-vallende-sterren-is/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "malediven noemt aankondiging kerstverbod een foutje",
+      "link": "https://nos.nl/artikel/2645450-malediven-noemt-aankondiging-kerstverbod-een-foutje"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "dooft de echte kaars door het succes van de ledvariant",
+      "link": "https://nos.nl/artikel/2645357-dooft-de-echte-kaars-door-het-succes-van-de-ledvariant"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "bijzonder jaar voor groninger kerken na overname zes monumenten",
+      "link": "https://nos.nl/artikel/2645439-bijzonder-jaar-voor-groninger-kerken-na-overname-zes-monumenten"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "franse judobroers verrichten heldendaad door skier uit lawine te redden",
+      "link": "https://nos.nl/artikel/2645446-franse-judobroers-verrichten-heldendaad-door-skier-uit-lawine-te-redden"
+    }
+  ]
+}
