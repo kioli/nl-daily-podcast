@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-28",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1787,
+  "est_minutes": 14,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "Euronews",
+    "NOS Buitenland",
+    "NOS Economie",
+    "RTL Algemeen",
+    "RTL Binnenland",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Student movement-backed Radomir Saicic wins Serbian presidency, vows to be president for all",
+      "link": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Trump says US Federal Reserve more ‘dangerous’ enemy than China or Russia",
+      "link": "https://www.aljazeera.com/economy/2026/12/28/trump-says-us-federal-reserve-more-dangerous-enemy-than-china-or-russia?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Japan executes two death-row inmates, local media report",
+      "link": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+      "link": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Serbia's student-backed Radomir Saičić claims decisive election victory",
+      "link": "https://www.euronews.com/2026/12/27/serbias-student-backed-radomir-saicic-claims-decisive-election-victory"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Engelse Greaves eerste vrouw ooit in achtste finales WK darts",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5672790/engelse-greaves-eerste-vrouw-ooit-achtste-finales-wk-darts"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Verraadt een ontsteking in je bloed hoe snel je geheugen achteruitgaat?",
+      "link": "https://scientias.nl/verraadt-een-ontsteking-in-je-bloed-hoe-snel-je-geheugen-achteruitgaat/"
+    },
+    {
+      "source": "RTL Algemeen",
+      "category": "algemeen",
+      "title": "Ruime meerderheid van de Nederlanders steunt vuurwerkverbod",
+      "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5672794/ruime-meerderheid-nederlanders-steunt-vuurwerkverbod"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "aantal bloemisten daalt het is geen vetpot je moet gek zijn van het vak",
+      "link": "https://nos.nl/artikel/2645475-aantal-bloemisten-daalt-het-is-geen-vetpot-je-moet-gek-zijn-van-het-vak"
+    },
+    {
+      "source": "RTL Binnenland",
+      "category": "binnenland",
+      "title": "Dode na aanrijding met trein op station Amsterdam Amstel",
+      "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5672755/aanrijding-trein-persoon-overleden-amsterdam-amstel"
+    },
+    {
+      "source": "NOS Buitenland",
+      "category": "buitenland",
+      "title": "34 mensen onthoofd in mozambique tienduizenden vluchten voor escalerend geweld",
+      "link": "https://nos.nl/artikel/2645557-34-mensen-onthoofd-in-mozambique-tienduizenden-vluchten-voor-escalerend-geweld"
+    }
+  ]
+}
