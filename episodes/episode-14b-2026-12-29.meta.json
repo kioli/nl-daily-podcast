@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-29",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1588,
+  "est_minutes": 13,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "Euronews",
+    "NOS Economie",
+    "RTL Algemeen",
+    "RTL Binnenland",
+    "RTL Buitenland",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Democrats vow to restrain Trump on Cuba once they take control of Congress in January",
+      "link": "https://www.euronews.com/2026/12/29/democrats-vow-to-restrain-trump-on-cuba-once-they-take-control-of-congress-in-january"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+      "link": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+      "link": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss"
+    },
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "At least two dead, several missing in western Germany building collapse",
+      "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Slovakia blocks EU27 statement calling for restraint in Cuba",
+      "link": "https://www.euronews.com/2026/12/29/slovakia-blocks-eu27-statement-calling-for-restraint-in-cuba"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "'Hands off Cuba': Demonstrators gather across Europe to protest US strikes on Havana",
+      "link": "https://www.euronews.com/2026/12/28/hands-off-cuba-demonstrators-gather-across-europe-to-protest-us-strikes-on-havana"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Darter Van Veen op WK in Londen al in derde ronde uitgeschakeld",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5672971/darter-van-veen-op-wk-londen-al-derde-ronde-uitgeschakeld"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "Starship ving zichzelf op, ISS wacht nog op laatste reparatiestap: ruimtevaartweek vol contrast",
+      "link": "https://scientias.nl/ruimtevaartupdate-28-12-2026/"
+    },
+    {
+      "source": "RTL Algemeen",
+      "category": "algemeen",
+      "title": "Nederlandse pers roept Sirât en Truly Naked uit tot beste films",
+      "link": "https://www.rtl.nl/boulevard/artikel/5672977/nederlandse-pers-roept-sirat-en-truly-naked-uit-tot-beste-films"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "zonnepanelen worden minder aantrekkelijk maar je kunt nog altijd geld verdienen",
+      "link": "https://nos.nl/artikel/2645640-zonnepanelen-worden-minder-aantrekkelijk-maar-je-kunt-nog-altijd-geld-verdienen"
+    },
+    {
+      "source": "RTL Binnenland",
+      "category": "binnenland",
+      "title": "Voor een borrel of diner, en ook voor statiegeld: we gebruikten nog nooit zoveel Tikkies",
+      "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5672972/tikkie-2026-meer-gebruikt-dan-ooit"
+    },
+    {
+      "source": "RTL Buitenland",
+      "category": "buitenland",
+      "title": "Van blijdschap tot protest: Cubanen in Nederland reageren op aanval",
+      "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5672917/cuba-aanval-amerika-nederlanders"
+    }
+  ]
+}
