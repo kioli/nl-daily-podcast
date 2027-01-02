@@ -1,0 +1,109 @@
+{
+  "date": "2027-01-02",
+  "model": "qwen2.5:14b",
+  "tts": "piper",
+  "voice": "nl_NL-alex-medium.onnx",
+  "length_scale": "1.15",
+  "words": 1354,
+  "est_minutes": 11,
+  "n_articles": 14,
+  "n_world_sources": 8,
+  "sources_used": [
+    "Al Jazeera - All",
+    "BBC News - World",
+    "EU Observer",
+    "Euronews",
+    "NOS Algemeen",
+    "NOS Binnenland",
+    "NOS Economie",
+    "RTL Buitenland",
+    "RTL Sport",
+    "Scientias.nl"
+  ],
+  "articles": [
+    {
+      "source": "Al Jazeera - All",
+      "category": "buitenland",
+      "title": "US and Israel attack Iran again: What we know so far",
+      "link": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "US, Israel launch new major combat operations against Iran as war spreads across region",
+      "link": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
+      "link": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "Euronews",
+      "category": "buitenland",
+      "title": "Could there be a fifth force of nature? New research offers a clue",
+      "link": "https://www.euronews.com/2027/01/01/could-there-be-a-fifth-force-of-nature-new-research-offers-a-clue"
+    },
+    {
+      "source": "BBC News - World",
+      "category": "buitenland",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "source": "EU Observer",
+      "category": "buitenland",
+      "title": "Russia’s tentacles in Europe and beyond are trying to make us into food for Putin’s imperialism",
+      "link": "https://euobserver.com/260024/russias-tentacles-in-europe-and-beyond-are-trying-to-make-us-into-food-for-putins-imperialism/"
+    },
+    {
+      "source": "RTL Sport",
+      "category": "sport",
+      "title": "Leeds is na winst op nieuwjaarsdag tegen Everton nieuwe nummer 4",
+      "link": "https://www.rtl.nl/nieuws/sport/artikel/5673644/leeds-na-winst-op-nieuwjaarsdag-tegen-everton-nieuwe-nummer-4"
+    },
+    {
+      "source": "Scientias.nl",
+      "category": "wetenschap",
+      "title": "De oorsprong van walrusslagtanden ligt mogelijk in een bijzondere tandstructuur",
+      "link": "https://scientias.nl/de-oorsprong-van-walrusslagtanden-ligt-mogelijk-in-een-bijzondere-tandstructuur/"
+    },
+    {
+      "source": "NOS Algemeen",
+      "category": "algemeen",
+      "title": "vs en israel vallen opnieuw iran aan explosies op meerdere plekken",
+      "link": "https://nos.nl/artikel/2646137-vs-en-israel-vallen-opnieuw-iran-aan-explosies-op-meerdere-plekken"
+    },
+    {
+      "source": "NOS Economie",
+      "category": "economie",
+      "title": "aex sluit opvallend sterk beursjaar af net geen recordstand",
+      "link": "https://nos.nl/artikel/2645998-aex-sluit-opvallend-sterk-beursjaar-af-net-geen-recordstand"
+    },
+    {
+      "source": "NOS Binnenland",
+      "category": "binnenland",
+      "title": "oud militair bol kerrebijn 99 overleden laatste knil veteraan van bronbeek",
+      "link": "https://nos.nl/artikel/2646132-oud-militair-bol-kerrebijn-99-overleden-laatste-knil-veteraan-van-bronbeek"
+    },
+    {
+      "source": "RTL Buitenland",
+      "category": "buitenland",
+      "title": "VS en Israël vallen Iran aan, Israëliërs gewaarschuwd voor raketaanvallen",
+      "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5673648/explosies-gehoord-iran-mashhad-en-teheran"
+    }
+  ]
+}
